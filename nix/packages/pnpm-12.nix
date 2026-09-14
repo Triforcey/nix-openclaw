@@ -14,6 +14,10 @@ let
         package = "exe.darwin-arm64";
         hash = "sha512-N0ZykiDWCvqSBJvt71j7cSoBR993FqvYZFtmpCtqvW3pguiI+NAgraLPA5OTwu5mV+/d8hYpVcPktJA3xFDLtA==";
       };
+      aarch64-linux = {
+        package = "exe.linux-arm64";
+        hash = "sha256-gRfWXyjmJ+lJ1fxl1jNCJmMmgmpW+jdDF78T/hFmpQ4=";
+      };
       x86_64-linux = {
         package = "exe.linux-x64";
         hash = "sha512-yc+QlZR+9+nr29J4fRzhMoapgxTBDndq/+peyoq1XUufnQFnfbXUMFudDIKzHi545linGqmOmXfn0NoufNgcOg==";
