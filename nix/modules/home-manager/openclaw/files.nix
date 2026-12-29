@@ -29,11 +29,6 @@ let
           source = bootstrapFiles.soul;
         }
         {
-          optionName = "tools";
-          targetName = "TOOLS.md";
-          source = bootstrapFiles.tools;
-        }
-        {
           optionName = "identity";
           targetName = "IDENTITY.md";
           source = bootstrapFiles.identity;
@@ -44,6 +39,11 @@ let
           source = bootstrapFiles.user;
         }
       ]
+      ++ lib.optional (bootstrapFiles.tools != null) {
+        optionName = "tools";
+        targetName = "TOOLS.md";
+        source = bootstrapFiles.tools;
+      }
       ++ lib.optional (bootstrapFiles.heartbeat != null) {
         optionName = "heartbeat";
         targetName = "HEARTBEAT.md";

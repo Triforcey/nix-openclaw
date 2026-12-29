@@ -84,8 +84,9 @@ let
         description = "Source file for the Nix-managed workspace SOUL.md bootstrap file.";
       };
       tools = lib.mkOption {
-        type = lib.types.path;
-        description = "Source file for the authored TOOLS.md content. nix-openclaw appends the generated Nix tool inventory.";
+        type = lib.types.nullOr lib.types.path;
+        default = null;
+        description = "Optional source file for the authored TOOLS.md content. nix-openclaw appends the generated Nix tool inventory. Upstream OpenClaw migrates TOOLS.md notes into AGENTS.md; set this only when TOOLS.md should remain Nix-managed.";
       };
       identity = lib.mkOption {
         type = lib.types.path;
